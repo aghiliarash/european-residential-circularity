@@ -1,0 +1,10 @@
+Country,Output,"Lifetime parameters k, L (joint)",Lifetime extension,Refurbishment share phi,S-B reuse,Gross-to-usable factor g,MI brick RS-M,MI steel RM-C
+Spain,BAU embodied carbon,0.663,0.002,0.002,0.001,0.008,0.027,0.083
+Spain,S-A net saving share,0.914,0.033,0.029,0.002,0.001,0.003,0.001
+Spain,S-A minus S-B saving,0.645,0.024,0.022,0.278,0.001,0.002,0.001
+Netherlands,BAU embodied carbon,0.287,0.003,0.002,0.002,0.04,0.255,0.018
+Netherlands,S-A net saving share,0.89,0.052,0.03,0.001,0.002,0.002,0.001
+Netherlands,S-A minus S-B saving,0.628,0.037,0.023,0.291,0.001,0.002,0.002
+France,BAU embodied carbon,0.69,0.001,0.001,0.002,0.016,0.073,0.025
+France,S-A net saving share,0.899,0.039,0.034,0.002,0.001,0.002,0.002
+France,S-A minus S-B saving,0.619,0.026,0.024,0.311,0.001,0.003,0.002

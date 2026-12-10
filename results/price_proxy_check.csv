@@ -1,0 +1,7 @@
+geo,window,start,end,n_quarters,identical_series,cum_change_cost_pct,cum_change_price_pct,r_yoy,mad_yoy_pp,r_qoq,mad_qoq_pp,yoy_sign_agreement_pct
+ES,full,1980-Q1,2026-Q3,187,True,560.7,560.7,1.0,0.0,1.0,0.0,100.0
+ES,2015-Q1..,2015-Q1,2026-Q3,47,True,41.0,41.0,1.0,0.0,1.0,0.0,100.0
+ES,2021-Q1..,2021-Q1,2026-Q3,23,True,33.4,33.4,1.0,0.0,1.0,0.0,100.0
+NL,full,2000-Q1,2026-Q2,106,False,105.1,112.1,0.575,2.94,0.212,1.41,76.0
+NL,2015-Q1..,2015-Q1,2026-Q2,46,False,51.9,77.2,0.378,3.79,0.187,1.75,89.0
+NL,2021-Q1..,2021-Q1,2026-Q2,22,False,32.2,36.3,0.375,3.54,0.308,1.66,95.0

@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software or dataset, please cite it as below."
+type: software
+title: "Beyond the backfilling illusion: demolition-calibrated material stock projections and carbon circularity of European residential buildings (code and data)"
+authors:
+  - family-names: "Aghili"
+    given-names: "Seyedarash"
+    affiliation: "Department of Civil Engineering, Yildiz Technical University, Istanbul, Turkiye"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"   # add before release
+version: "2.1.0"
+date-released: "2026-12-10"
+abstract: "Reproducible code and data for a demolition-calibrated dynamic material stock model of 39.9 million residential buildings in 48 mainland NUTS-2 regions of Spain, the Netherlands and France, 2025-2050."
+license: MIT
+repository-code: "https://github.com/GITHUB-USERNAME/european-residential-circularity-dmsa-tea"   # replace GITHUB-USERNAME before release
+keywords:
+  - industrial ecology
+  - material stock analysis
+  - demolition rate calibration
+  - approximate Bayesian computation
+  - embodied carbon
+  - construction and demolition waste
+  - circular economy

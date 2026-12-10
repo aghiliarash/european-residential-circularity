@@ -1,0 +1,19 @@
+Case,Country,BAU carbon (MtCO2e),Rate 2025 (%/yr),S-A net saving (%),P(S-A > S-B)
+uncalibrated_v1_lifetimes,Spain,536.83,1.751,29.0,0.939
+uncalibrated_v1_lifetimes,Netherlands,173.37,2.518,26.7,0.886
+uncalibrated_v1_lifetimes,France,915.72,3.507,23.7,0.79
+no_floor_area_anchoring,Spain,28.85,0.055,10.6,0.325
+no_floor_area_anchoring,Netherlands,15.92,0.125,14.1,0.419
+no_floor_area_anchoring,France,51.68,0.091,11.8,0.345
+all_regions_incl_islands,Spain,21.75,0.055,10.6,0.325
+all_regions_incl_islands,Netherlands,16.27,0.125,14.1,0.419
+all_regions_incl_islands,France,42.98,0.091,11.8,0.345
+dirichlet_prior_shift_concrete,Spain,20.4,0.055,10.6,0.325
+dirichlet_prior_shift_concrete,Netherlands,16.15,0.125,14.1,0.419
+dirichlet_prior_shift_concrete,France,42.49,0.091,11.8,0.345
+dirichlet_prior_shift_masonry,Spain,20.45,0.055,10.6,0.325
+dirichlet_prior_shift_masonry,Netherlands,16.4,0.125,14.1,0.419
+dirichlet_prior_shift_masonry,France,43.08,0.091,11.8,0.344
+dirichlet_reseeded,Spain,20.47,0.055,10.6,0.325
+dirichlet_reseeded,Netherlands,16.26,0.125,14.1,0.419
+dirichlet_reseeded,France,42.7,0.091,11.8,0.345

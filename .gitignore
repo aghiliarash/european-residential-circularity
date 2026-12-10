@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+data/processed/_work_nuts2.duckdb*
+data/processed/_duckdb_tmp/
+*.part

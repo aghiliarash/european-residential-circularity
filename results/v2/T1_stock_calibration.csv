@@ -1,0 +1,4 @@
+Country,NUTS-2 regions (mainland),Buildings (mainland),"EUBUCCO GFA, all regions (km²)","Usable floor area, national statistics (km²)",Anchor factor,Modelled GFA (km²),Pre-1980 GFA share (%),Unknown-age GFA rescaled (%),Observed demolition band (%/yr),Calibrated rate 2025 (%/yr),v1 lifetime prior rate 2025 (%/yr),Posterior k,Posterior L (yr)
+Spain,15,"11,143,471","4,796","2,835",0.71 (0.66–0.76),"3,168 (2,931–3,406)",42.3,7.1,0.03–0.12,0.055 (0.032–0.109),1.75 (1.06–3.12),2.41 (1.57–5.35),312 (180–679)
+Netherlands,12,"6,344,356","1,155",984,1.02 (0.95–1.10),"1,181 (1,093–1,270)",54.9,1.1,0.10–0.16,0.125 (0.102–0.156),2.52 (1.53–4.47),2.56 (1.56–5.44),242 (174–403)
+France,21,"22,455,632","5,156","3,552",0.83 (0.77–0.89),"4,234 (3,916–4,551)",62.2,19.6,0.05–0.20,0.091 (0.053–0.183),3.51 (2.13–6.20),2.52 (1.56–5.41),294 (192–597)

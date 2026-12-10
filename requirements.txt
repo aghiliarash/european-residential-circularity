@@ -1,0 +1,11 @@
+# v2 model, tables and figures (scripts 03b-06); tested with Python 3.13.18
+numpy>=2.0
+scipy>=1.13
+pandas>=2.2
+openpyxl>=3.1
+matplotlib>=3.8
+# v1 ingestion and EUBUCCO cohort extraction (scripts 01-03) additionally need:
+duckdb==2.0.1
+eurostat==1.1.1
+pyarrow>=16
+requests>=2.31

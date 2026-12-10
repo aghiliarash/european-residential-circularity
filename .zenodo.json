@@ -1,0 +1,41 @@
+{
+  "title": "Beyond the backfilling illusion: demolition-calibrated material stock projections and carbon circularity of European residential buildings (code and data, v2.1.0)",
+  "upload_type": "software",
+  "description": "Reproducible code and data for a demolition-calibrated dynamic material stock model of 39.9 million residential buildings in 48 mainland NUTS-2 regions of Spain, the Netherlands and France (2025-2050). Floor area is anchored to national dwelling statistics and Weibull demolition parameters are calibrated to observed national demolition rates by approximate Bayesian computation. The package contains harmonised NUTS-2 cohorts derived from EUBUCCO v0.2, calibration targets with sources, the 10,000-draw ensemble, regional outputs, the mineral-recovery carbon accounting (current aggregate routes and an emerging cementitious route), secondary-material price parity, sensitivity and robustness analyses, and all figures and tables of the accompanying manuscript and its Supplementary Material. Version 1 outputs are kept under results/v1_original for comparison.",
+  "creators": [
+    {
+      "name": "Aghili, Seyedarash",
+      "affiliation": "Department of Civil Engineering, Yildiz Technical University, Istanbul, Turkiye"
+    }
+  ],
+  "license": "MIT",
+  "version": "2.1.0",
+  "keywords": [
+    "industrial ecology",
+    "material stock analysis",
+    "demolition rate calibration",
+    "approximate Bayesian computation",
+    "embodied carbon",
+    "construction and demolition waste",
+    "circular economy",
+    "building lifetime"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.10782341",
+      "relation": "requires",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1038/s41597-023-02040-2",
+      "relation": "requires",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1038/s41597-024-03190-7",
+      "relation": "requires",
+      "scheme": "doi"
+    }
+  ],
+  "notes": "Code: MIT. Processed data, results and figures: CC-BY-4.0. Raw inputs keep their original licences. Add ORCID to creators before publishing."
+}

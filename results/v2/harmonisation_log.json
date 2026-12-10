@@ -1,0 +1,49 @@
+{
+  "rule": "regional rescaling of known-age cohorts to NUTS-2 totals, all countries",
+  "non_mainland_excluded": {
+    "ES53": "Illes Balears",
+    "ES63": "Ceuta",
+    "ES64": "Melilla",
+    "ES70": "Canarias",
+    "FRM0": "Corse"
+  },
+  "countries": {
+    "ES": {
+      "regions_all": 19,
+      "regions_mainland": 15,
+      "buildings_all": 11932877,
+      "buildings_mainland": 11143471,
+      "gfa_km2_all": 4796.0,
+      "gfa_km2_mainland": 4466.0,
+      "unknown_age_gfa_share": 0.0706,
+      "pre1980_gfa_share_mainland": 0.4232,
+      "apartment_gfa_share_mainland": 0.7061,
+      "subtype_estimated_share_buildings": 0.9538
+    },
+    "NL": {
+      "regions_all": 12,
+      "regions_mainland": 12,
+      "buildings_all": 6344356,
+      "buildings_mainland": 6344356,
+      "gfa_km2_all": 1154.7,
+      "gfa_km2_mainland": 1154.7,
+      "unknown_age_gfa_share": 0.0107,
+      "pre1980_gfa_share_mainland": 0.5492,
+      "apartment_gfa_share_mainland": 0.7555,
+      "subtype_estimated_share_buildings": 0.9448
+    },
+    "FR": {
+      "regions_all": 22,
+      "regions_mainland": 21,
+      "buildings_all": 22626488,
+      "buildings_mainland": 22455632,
+      "gfa_km2_all": 5155.7,
+      "gfa_km2_mainland": 5121.2,
+      "unknown_age_gfa_share": 0.1962,
+      "pre1980_gfa_share_mainland": 0.6216,
+      "apartment_gfa_share_mainland": 0.3553,
+      "subtype_estimated_share_buildings": 0.9681
+    }
+  },
+  "check_FR_matches_v1_benchmark": true
+}

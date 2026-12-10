@@ -1,0 +1,321 @@
+{
+  "main_results": {
+    "ES": {
+      "waste_regime_2024": {
+        "year": "2024",
+        "trt_Mt": 13.98,
+        "headline_recovery_RCV_R_B_pct": 81.29,
+        "recycling_RCV_R_pct": 77.32,
+        "backfill_RCV_B_pct": 3.97,
+        "disposal_DSP_L_OTH_pct": 18.17,
+        "haz_trt_share": 9.2e-05,
+        "haz_trt_pct": 0.0092,
+        "haz_disposal_share": 6.1e-05,
+        "haz_recycled_of_haz_pct": 0.0
+      },
+      "price_anchors_PRC_PRR": {
+        "I21_2024Q4": 118.1,
+        "I21_2026Q2": 123.9,
+        "pct_change_24Q4_to_26Q2": 4.91
+      },
+      "primary_material_Mt": {
+        "BAU": {
+          "p05": 1261.71,
+          "p50": 1825.9,
+          "p95": 2595.32
+        },
+        "S_A": {
+          "p05": 746.77,
+          "p50": 1098.12,
+          "p95": 1634.69
+        },
+        "S_B": {
+          "p05": 1020.26,
+          "p50": 1504.39,
+          "p95": 2185.84
+        }
+      },
+      "embodied_carbon_MtCO2e": {
+        "BAU": {
+          "p05": 319.56,
+          "p50": 460.69,
+          "p95": 656.43
+        },
+        "S_A": {
+          "p05": 189.01,
+          "p50": 277.2,
+          "p95": 411.09
+        },
+        "S_B": {
+          "p05": 257.18,
+          "p50": 379.88,
+          "p95": 549.97
+        }
+      },
+      "median_reduction_pct": {
+        "S_A_mass": 39.5,
+        "S_B_mass": 17.5,
+        "S_A_ec": 39.7,
+        "S_B_ec": 17.5
+      },
+      "haz_trt_BAU_kt": {
+        "p05": 91.77,
+        "p50": 127.72,
+        "p95": 170.95
+      },
+      "haz_disposal_BAU_kt": {
+        "p05": 60.85,
+        "p50": 84.69,
+        "p95": 113.35
+      },
+      "pi_star_2024Q4": {
+        "steel": 0.9242,
+        "wood": 0.7996,
+        "concrete": 0.9448,
+        "brick": 0.9475
+      },
+      "pi_star_2026Q2": {
+        "steel": 0.9148,
+        "wood": 0.7958,
+        "concrete": 0.9347,
+        "brick": 0.9373
+      },
+      "delta_pi_star": {
+        "steel": -0.0092,
+        "wood": -0.0035,
+        "concrete": -0.0102,
+        "brick": -0.0103
+      },
+      "d_star_km": {
+        "steel": 21552.9,
+        "wood": 3435.3,
+        "concrete": 1435.3,
+        "brick": 2611.8
+      },
+      "rank_r2": {
+        "weibull_life": 0.886,
+        "reuse_sb": 0.073,
+        "mi_concrete_RM": 0.013,
+        "mi_steel_RM": 0.039
+      }
+    },
+    "NL": {
+      "waste_regime_2024": {
+        "year": "2024",
+        "trt_Mt": 20.71,
+        "headline_recovery_RCV_R_B_pct": 99.51,
+        "recycling_RCV_R_pct": 99.51,
+        "backfill_RCV_B_pct": 0.0,
+        "disposal_DSP_L_OTH_pct": 0.28,
+        "haz_trt_share": 0.108946,
+        "haz_trt_pct": 10.8946,
+        "haz_disposal_share": 0.001984,
+        "haz_recycled_of_haz_pct": 96.3
+      },
+      "price_anchors_PRC_PRR": {
+        "I21_2024Q4": 122.9,
+        "I21_2026Q2": 133.4,
+        "pct_change_24Q4_to_26Q2": 8.54
+      },
+      "primary_material_Mt": {
+        "BAU": {
+          "p05": 391.34,
+          "p50": 552.62,
+          "p95": 761.11
+        },
+        "S_A": {
+          "p05": 237.63,
+          "p50": 345.55,
+          "p95": 504.4
+        },
+        "S_B": {
+          "p05": 315.66,
+          "p50": 455.09,
+          "p95": 638.36
+        }
+      },
+      "embodied_carbon_MtCO2e": {
+        "BAU": {
+          "p05": 100.93,
+          "p50": 141.53,
+          "p95": 193.32
+        },
+        "S_A": {
+          "p05": 61.24,
+          "p50": 88.59,
+          "p95": 128.46
+        },
+        "S_B": {
+          "p05": 81.14,
+          "p50": 116.66,
+          "p95": 162.43
+        }
+      },
+      "median_reduction_pct": {
+        "S_A_mass": 37.1,
+        "S_B_mass": 17.5,
+        "S_A_ec": 37.1,
+        "S_B_ec": 17.5
+      },
+      "haz_trt_BAU_kt": {
+        "p05": 37505.23,
+        "p50": 51681.17,
+        "p95": 68396.71
+      },
+      "haz_disposal_BAU_kt": {
+        "p05": 683.0,
+        "p50": 941.16,
+        "p95": 1245.56
+      },
+      "pi_star_2024Q4": {
+        "steel": 0.9164,
+        "wood": 0.7965,
+        "concrete": 0.9363,
+        "brick": 0.9389
+      },
+      "pi_star_2026Q2": {
+        "steel": 0.9014,
+        "wood": 0.7904,
+        "concrete": 0.9199,
+        "brick": 0.9226
+      },
+      "delta_pi_star": {
+        "steel": -0.0149,
+        "wood": -0.0057,
+        "concrete": -0.0165,
+        "brick": -0.0167
+      },
+      "d_star_km": {
+        "steel": 21552.9,
+        "wood": 3435.3,
+        "concrete": 1435.3,
+        "brick": 2611.8
+      },
+      "rank_r2": {
+        "weibull_life": 0.852,
+        "reuse_sb": 0.09,
+        "mi_concrete_RM": 0.009,
+        "mi_steel_RM": 0.026
+      }
+    },
+    "FR": {
+      "waste_regime_2024": {
+        "year": "2024",
+        "trt_Mt": 60.34,
+        "headline_recovery_RCV_R_B_pct": 81.94,
+        "recycling_RCV_R_pct": 65.68,
+        "backfill_RCV_B_pct": 16.26,
+        "disposal_DSP_L_OTH_pct": 17.89,
+        "haz_trt_share": 0.011077,
+        "haz_trt_pct": 1.1077,
+        "haz_disposal_share": 0.011077,
+        "haz_recycled_of_haz_pct": 0.0
+      },
+      "price_anchors_PRC_PRR": {
+        "I21_2024Q4": 113.6,
+        "I21_2026Q2": 113.3,
+        "pct_change_24Q4_to_26Q2": -0.26
+      },
+      "primary_material_Mt": {
+        "BAU": {
+          "p05": 2392.98,
+          "p50": 3308.85,
+          "p95": 4396.0
+        },
+        "S_A": {
+          "p05": 1504.79,
+          "p50": 2173.89,
+          "p95": 3109.25
+        },
+        "S_B": {
+          "p05": 1932.05,
+          "p50": 2718.2,
+          "p95": 3707.9
+        }
+      },
+      "embodied_carbon_MtCO2e": {
+        "BAU": {
+          "p05": 595.95,
+          "p50": 810.85,
+          "p95": 1055.84
+        },
+        "S_A": {
+          "p05": 372.13,
+          "p50": 533.34,
+          "p95": 750.85
+        },
+        "S_B": {
+          "p05": 478.89,
+          "p50": 667.95,
+          "p95": 894.27
+        }
+      },
+      "median_reduction_pct": {
+        "S_A_mass": 33.9,
+        "S_B_mass": 17.5,
+        "S_A_ec": 34.0,
+        "S_B_ec": 17.5
+      },
+      "haz_trt_BAU_kt": {
+        "p05": 24610.74,
+        "p50": 33316.32,
+        "p95": 43144.03
+      },
+      "haz_disposal_BAU_kt": {
+        "p05": 24610.74,
+        "p50": 33316.32,
+        "p95": 43144.03
+      },
+      "pi_star_2024Q4": {
+        "steel": 0.9318,
+        "wood": 0.8029,
+        "concrete": 0.9534,
+        "brick": 0.9562
+      },
+      "pi_star_2026Q2": {
+        "steel": 0.9324,
+        "wood": 0.8031,
+        "concrete": 0.9539,
+        "brick": 0.9569
+      },
+      "delta_pi_star": {
+        "steel": 0.0005,
+        "wood": 0.0002,
+        "concrete": 0.0006,
+        "brick": 0.0006
+      },
+      "d_star_km": {
+        "steel": 21552.9,
+        "wood": 3435.3,
+        "concrete": 1435.3,
+        "brick": 2611.8
+      },
+      "rank_r2": {
+        "weibull_life": 0.811,
+        "reuse_sb": 0.116,
+        "mi_concrete_RM": 0.006,
+        "mi_steel_RM": 0.016
+      }
+    }
+  },
+  "dirichlet_alpha_sensitivity": {
+    "ES": {
+      "BAU_EC_p50_base": 460.69,
+      "BAU_EC_p50_alpha5": 460.88,
+      "BAU_EC_p50_alpha50": 460.67,
+      "max_pct_diff": 0.041
+    },
+    "NL": {
+      "BAU_EC_p50_base": 141.53,
+      "BAU_EC_p50_alpha5": 141.11,
+      "BAU_EC_p50_alpha50": 141.5,
+      "max_pct_diff": 0.297
+    },
+    "FR": {
+      "BAU_EC_p50_base": 810.85,
+      "BAU_EC_p50_alpha5": 812.43,
+      "BAU_EC_p50_alpha50": 812.86,
+      "max_pct_diff": 0.248
+    }
+  }
+}
