@@ -5,13 +5,18 @@ title: "Beyond the backfilling illusion: demolition-calibrated material stock pr
 authors:
   - family-names: "Aghili"
     given-names: "Seyedarash"
-    affiliation: "Department of Civil Engineering, Yildiz Technical University, Istanbul, Turkiye"
+    email: "seyedarash.aghili@std.yildiz.edu.tr"
+    affiliation: "Department of Civil Engineering, Yildiz Technical University, Davutpasa Campus, 34220 Istanbul, Türkiye (corresponding author)"
     # orcid: "https://orcid.org/0000-0000-0000-0000"   # add before release
+  - family-names: "Aygörmez"
+    given-names: "Yurdakul"
+    email: "aygormez@yildiz.edu.tr"
+    affiliation: "Department of Civil Engineering, Yildiz Technical University, Davutpasa Campus, 34220 Istanbul, Türkiye"
 version: "2.1.0"
 date-released: "2026-12-10"
 abstract: "Reproducible code and data for a demolition-calibrated dynamic material stock model of 39.9 million residential buildings in 48 mainland NUTS-2 regions of Spain, the Netherlands and France, 2025-2050."
 license: MIT
-repository-code: "https://github.com/GITHUB-USERNAME/european-residential-circularity-dmsa-tea"   # replace GITHUB-USERNAME before release
+repository-code: "https://github.com/aghiliarash/european-residential-circularity"
 keywords:
   - industrial ecology
   - material stock analysis

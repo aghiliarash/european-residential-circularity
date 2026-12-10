@@ -5,7 +5,11 @@
   "creators": [
     {
       "name": "Aghili, Seyedarash",
-      "affiliation": "Department of Civil Engineering, Yildiz Technical University, Istanbul, Turkiye"
+      "affiliation": "Department of Civil Engineering, Yildiz Technical University, Davutpasa Campus, 34220 Istanbul, Türkiye (corresponding author)"
+    },
+    {
+      "name": "Aygörmez, Yurdakul",
+      "affiliation": "Department of Civil Engineering, Yildiz Technical University, Davutpasa Campus, 34220 Istanbul, Türkiye"
     }
   ],
   "license": "MIT",
@@ -37,5 +41,5 @@
       "scheme": "doi"
     }
   ],
-  "notes": "Code: MIT. Processed data, results and figures: CC-BY-4.0. Raw inputs keep their original licences. Add ORCID to creators before publishing."
+  "notes": "Corresponding author: Seyedarash Aghili (seyedarash.aghili@std.yildiz.edu.tr). Co-author: Yurdakul Aygörmez (aygormez@yildiz.edu.tr). Code: MIT. Processed data, results and figures: CC-BY-4.0. Raw inputs keep their original licences. Add ORCID to creators before publishing."
 }
