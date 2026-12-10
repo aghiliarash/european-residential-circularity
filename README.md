@@ -82,7 +82,7 @@ EUBUCCO v0.2 ([docs.eubucco.com/v0.2](https://docs.eubucco.com/v0.2/)); RASMI v2
 
 ## Licence
 
-Code: MIT. Processed data, results, and figures: CC-BY-4.0. Raw inputs retain their original licences.
+Code: MIT. Processed data, results, and figures: CC-BY-4.0. Raw inputs retain their original ([licences](https://github.com/aghiliarash/european-residential-circularity?tab=MIT-1-ov-file)).
 
 ## Citation
 
