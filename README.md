@@ -95,4 +95,4 @@ Code: MIT. Processed data, results, and figures: CC-BY-4.0. Raw inputs retain th
   url = {https://github.com/aghiliarash/circular-housing-renewal-inflation}
 }
 ```
-See `CITATION.cff`. Archived on Zenodo: DOI to be added after the v2.1.0 release ([Zenodo DOI](https://doi.org/10.5281/zenodo.XXXXXXX)).
+See `CITATION.cff`. Archived on Zenodo: DOI to be added after the v2.1.0 release ([Zenodo DOI](https://doi.org/10.5281/zenodo.25068298)).
