@@ -86,4 +86,13 @@ Code: MIT. Processed data, results, and figures: CC-BY-4.0. Raw inputs retain th
 
 ## Citation
 
+```bash
+@article{aghili_2026,
+  author = {Aghili, Seyedarash and Aygörmez, Yurdakul},
+  title = {Circular Housing Renewal under Inflation: Cost Risk, Carbon Attribution, and Grant Portfolios},
+  year = {2026},
+  journal = { },
+  url = {https://github.com/aghiliarash/circular-housing-renewal-inflation}
+}
+```
 See `CITATION.cff`. Archived on Zenodo: DOI to be added after the v2.1.0 release ([Zenodo DOI](https://doi.org/10.5281/zenodo.XXXXXXX)).
