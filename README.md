@@ -93,6 +93,6 @@ Seed: `20261130`. A clean run reproduces every reported value. File bytes can di
 
 If you use this code or processed dataset, please cite `CITATION.cff` or:
 
-> Aghili, S., & Aygörmez, Y. (2026). *Preventing demolition waste vs. downcycling mineral flows: Demolition-calibrated stock projections and carbon circularity in European housing* (Version 2.2.4) [Software and data]. https://github.com/aghiliarash/european-residential-circularity
+> Aghili, S., & Aygörmez, Y. (2026). *Demolition, Waste Recovery and Embodied Carbon in European Housing: Circular Economy Strategies* (Version 2.2.4) [Software and data]. https://github.com/aghiliarash/european-residential-circularity
 
 The earlier release, version 2.1.0, is archived at https://doi.org/10.5281/zenodo.25068298. Add the DOI of version 2.2.4 here once Zenodo has issued it.
