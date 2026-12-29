@@ -1,188 +1,98 @@
-# Circular Housing Renewal under Inflation: Cost Risk, Carbon Attribution, and Grant Portfolios
-**Operationalizing Stochastic Life-Cycle Costing and Geospatial Portfolio Selection in High-Inflation Urban Renewal**  
-`License: MIT` `Python 3.10+` `NumPy` `SciPy` `GeoPandas` `OSMnx` `Reproducible`
+# European Residential Building Material Stocks & Carbon Circularity (`v2.2.4`)
+
+Reproducible data, model code, calibration targets, and figure-generation pipeline for:
+
+> **Preventing demolition waste vs. downcycling mineral flows: Demolition-calibrated stock projections and carbon circularity in European housing**  
+> Seyedarash Aghili\*, Yurdakul Aygörmez  
+> Department of Civil Engineering, Yıldız Technical University, Davutpaşa Campus, 34220 Istanbul, Türkiye  
+> \*Corresponding author: `seyedarash.aghili@std.yildiz.edu.tr`
+
+[![Code License: MIT](https://img.shields.io/badge/Code%20License-MIT-green.svg)](LICENSE)
+[![Data License: CC BY 4.0](https://img.shields.io/badge/Data%20License-CC%20BY%204.0-lightgrey.svg)](LICENSE-DATA.md)
 
 ---
 
-## 📋 Overview
-This repository provides a complete simulation-calibrated analytical pipeline for evaluating circular housing renewal under extreme macroeconomic volatility. The study couples stochastic life-cycle costing (LCC), dynamic whole-life carbon (WLC) accounting, and chance-constrained portfolio selection to govern multi-site urban transformation programs in Istanbul (Turkish Law No. 6306).
+## Overview
 
-### The Challenge
-Transitioning from virgin-material reconstruction to circular structural retrofitting requires higher upfront capital expenditure at contract award. Recovering this investment depends on avoiding future replacement outlays over a multi-decade horizon. In economies experiencing high construction inflation (+77.07% real drift), deterministic appraisals obscure upper-tail expenditure risk, while traditional carbon assessments conflate operational electrification with physical material reuse.
+This repository implements an offline, deterministic (`seed = 20261130`) dynamic material stock-flow and carbon-circularity model covering **39.94 million residential buildings across 48 mainland NUTS-2 regions** in Spain, the Netherlands, and France over **2025–2050**:
 
-### Key Innovation
-A hybrid numerical and geospatial evaluation architecture combining:
-
-- **Stochastic Price Dynamics:** Mean-reverting Ornstein–Uhlenbeck (O–U) models capturing real construction drift and virgin-salvage market correlations.
-- **Symmetric Carbon Attribution:** Strict boundary separation between 30-year grid-dynamic operational emissions, invariant embodied circularity, and Year-60 end-of-life credits.
-- **Chance-Constrained Governance:** Lognormal portfolio optimization assessing multi-site procurement feasibility beneath statutory municipal grant ceilings.
-- **Empirical Geospatial Validation:** Live 3D morphology (VoxCity) and arterial road-network routing (OSMnx) to benchmark theoretical building archetypes and spatial bundling assumptions.
+1. **Spatial Stock Assembly & Register Anchoring:** EUBUCCO v0.2 residential footprints and heights anchored to official national dwelling registers (CBS, INSEE, INE) via a gross-to-usable factor $g \sim U(1.10, 1.30)$.
+2. **Probabilistic Material & Carbon Accounting:** Latin Hypercube Sampling (10,000 draws) over complete RASMI v20230905 OECD_EU15 quantile functions ($p_0$–$p_{100}$) and TABULA/EPISCOPE Dirichlet structural priors.
+3. **Empirical Bayesian Demolition Calibration:** Rejection-sampling Approximate Bayesian Computation (ABC; 400,000 prior draws) constraining two-parameter Weibull survival hazards $(k, L)$ to observed national demolition bands.
+4. **Circularity Scenarios, Mineral Recovery & Economics:** Evaluates BAU, lifetime extension (S-A: $+15$–$25$ yr, refurbishment burden $\varphi \sim U(0.05, 0.35)$), selective component reuse (S-B: $r_{\text{S-B}} \sim U(0.10, 0.30)$), Eurostat W121 mineral recovery (current aggregate/backfill vs. disaggregated concrete/brick cementitious upcycling), Module B6 operational-energy break-even ($\Delta e_{\text{op}}^*$), and 2026-Q2 secondary-to-primary price parity ($\pi_m^*$).
 
 ---
 
-## 🚀 Quick Start
+## Headline Results (medians of 10,000 Draws)
 
-### Installation
+| Metric | Spain | Netherlands | France |
+| :--- | :---: | :---: | :---: |
+| Mainland residential buildings | 11,143,471 | 6,344,356 | 22,455,632 |
+| Standing stock mass (Gt) | 4.2 | 1.6 | 5.9 |
+| Calibrated 2025 retirement rate (% yr⁻¹) | 0.055 | 0.125 | 0.091 |
+| Uncalibrated 70–100 yr prior rate (% yr⁻¹) | 1.75 | 2.52 | 3.51 |
+| Extended 120–150 yr prior rate (% yr⁻¹) | 0.39 | 0.54 | 0.71 |
+| Calibrated BAU replacement carbon, 2025–2050 (MtCO₂e) | 20.4 | 16.3 | 42.7 |
+| Uncalibrated 70–100 yr BAU carbon, unanchored (MtCO₂e) | 536.8 | 173.4 | 915.7 |
+| Extended 120–150 yr BAU carbon, unanchored (MtCO₂e) | 187.9 | 62.1 | 345.4 |
+| Reported 2024 mineral recovery, Eurostat W121 (%) | 81.3 (4.0 backfill) | 99.5 (0.0 backfill) | 81.9 (16.3 backfill) |
+| Carbon avoided under current aggregate/backfill routes (% of BAU) | −0.56 | −0.71 | −0.58 |
+| Cementitious upcycling ceiling: concrete + brick (% of BAU) | 49.4 (4.4 + 44.9) | 69.9 (5.5 + 64.1) | 44.4 (3.7 + 40.5) |
+| Lifetime extension (S-A) net carbon saving (%) | 10.6 | 14.1 | 11.8 |
+| Selective component reuse (S-B) carbon saving (%) | 17.5 | 17.5 | 17.5 |
+| Operational-energy break-even penalty, ΔT = 20 yr (kgCO₂e m⁻² yr⁻¹) | 14.4 | 14.3 | 14.5 |
+| Required discount for cost parity: mineral / steel / wood (%) | 6.2–6.5 / 8.5 / 20.3 | 7.7–8.0 / 9.9 / 20.8 | 4.2–4.5 / 6.7 / 19.7 |
+
+---
+
+## Manuscript Table & Figure Mapping
+
+| Manuscript Item | Repository Output |
+| :--- | :--- |
+| **Table 1** (Monte Carlo parameter summary) | `scripts/model_v2.py` |
+| **Table 2** (Stock, calibration, flows, mineral recovery) | `results/v2/T1_stock_calibration.csv`, `T2_scenarios.csv`, `T3_circularity.csv`, `T7_revision_checks.csv` |
+| **Table 3** (Secondary-material price parity) | `results/v2/T4_economics.csv` |
+| **Table S1** (Calibration targets) | `data/calibration/calibration_targets.csv` |
+| **Table S2** (Parameters) | `scripts/model_v2.py` |
+| **Table S3** (Robustness) | `results/v2/T6_robustness.csv` |
+| **Table S4** (Sensitivity) | `results/v2/T5_sensitivity.csv` |
+| **Figures 1–4, S1 & Graphical Abstract** | `figures/v2/` |
+
+---
+
+## Quick start (offline reproduction)
+
+Tested on Python 3.13 with NumPy 2.5, SciPy 1.18, pandas 3.0-3.1 and Matplotlib 3.11. All inputs are in `data/`, so no network access is needed once the packages are installed. A full run takes about 30 seconds.
 
 ```bash
-
-git clone https://github.com/aghiliarash/circular-housing-renewal-inflation.git
-cd circular-housing-renewal-inflation
+pip install -r requirements.txt
+python scripts/03b_harmonise_cohorts.py  # harmonised cohorts and scope
+python scripts/04_run_model_v2.py        # calibration, 10,000-draw ensemble, sensitivity cases
+python scripts/05a_framework_figure.py   # Figure 1
+python scripts/05_figures_v2.py          # Figures 2-4 and S1
+python scripts/08_revision_checks.py     # extended prior, concrete/brick split, Module B6, decarbonisation, ES subtype
+python scripts/06_tables_v2.py           # tables T1-T6 and summary_tables_v2.xlsx (reads the output of 08)
+python scripts/07_graphical_abstract.py  # graphical abstract (reads the model results)
 ```
 
-### Dependencies
+Seed: `20261130`. A clean run reproduces every reported value. File bytes can differ in the last floating-point digits, compression or PDF dates, depending on the package builds.
 
-```bash
-The pipeline is divided into Core Analytics (fast, offline) and Geospatial Validation (requires internet and spatial libraries).
-1. Core Analytics (Base Environment)
-```
-```bash
-pip install numpy scipy pandas matplotlib pyyaml
-```
-```bash
-2. Geospatial Validation (Conda Environment Recommended)
-conda env create -f environment.yml
-conda activate ual_istanbul
-Run the Pipelines
-Execute Core Analytics & Figure Generation:
-```
-```bash
-python appendix_controls_v2.py
-python generate_all_figures.py
-Execute Live Geospatial Calibration:
-python run_ual_validation.py
-All outputs map to the outputs/tables/ and outputs/figures/ directories.
-```
-
-## 📁 Repository Structure
-
-File / Directory	Purpose
-appendix_controls_v2.py	Master script — Complete 8-module reproducible core pipeline and verification suite (CHK-1 to CHK-7).
-run_ual_validation.py	Geospatial script — Live empirical extraction using VoxCity, GBMI, and OSMnx.
-generate_all_figures.py	Plotting script — Renders 300-dpi publication-ready graphics.
-config/study_spec.yaml	Single source of truth for all design decisions, inputs, and accounting parameters.
-data/	Stores published macroeconomic series and grid emission vectors.
-outputs/	Auto-generated target directory for all CSV tables, logs, and figures.
-
-## 🔧 Methodological Approach
-
-### 1. **Stochastic Price-Path Generation (O–U Process)**
-
-Real annual escalation rates for virgin materials, salvaged components, and energy tariffs evolve as correlated continuous-time mean-reverting diffusion processes. In the 40,000-draw Monte Carlo simulation, rates update via exact discrete annual recursion following a two-year tender price lock-in:
-
-r_m(t) = μ_m + exp(-θ_m)[r_m(t-1) - μ_m] + ε_m(t)
-
-where ε_m(t) ~ N(0, [σ_m² / 2θ_m][1 - exp(-2θ_m)])
-
-### 2. **Whole-Life Carbon (Boundary S)**
-
-The primary physical ledger sums undiscounted emissions across upfront embodied modules (A1–A5), 30-year replacements (B4), and 30-year operational energy (B6). Monetized carbon at $75/tCO₂e applies study-specific discounting exclusively to monetary present values. Year-60 demolition and beyond-boundary reuse credits are sequestered into a separate embodied-only reconciliation memorandum.
-
-### 3. Chance-Constrained Portfolio Selection
-
-The municipal agency selects a non-empty subset S from 15 candidate portfolios subject to a probabilistic reliability constraint under lognormal cost uncertainty (CV=3.0%):
-P[Cost(S) ≤ B_max] = Φ( [ln(B_max / μ_Cost(S)) + 0.5 σ_log²] / σ_log ) ≥ 0.950
-
-### 4. Open Geospatial Validation
-
-To ensure the 80.0 m²/unit stylized archetype matches empirical urban form, the run_ual_validation.py script queries 3D footprints across four Istanbul Law No. 6306 districts, establishing empirical envelope distributions and testing multi-site framework bundling against drivable arterial road distances (OSMnx).
-
-## 📊 Key Features
-
-### Integrated Appraisal
-Couples **Tier I** direct budget, **Tier II** financial LCC, and **Tier III** societal LCC within a single analytical boundary.
-
-### Global Sensitivity Design
-**Saltelli-Jansen estimator** across **3.93 million evaluations** separates:
-
-- Parametric uncertainty (Sobol indices)
-- Intrinsic Brownian path dispersion (Nested Law of Total Variance)
-
-### Interpretability-First Architecture
-
-| Feature | Description |
-|---------|-------------|
-| ✅ Transparent Design | All cost build-ups, carbon attribution steps, and stochastic boundaries documented as strict accounting identities |
-| ✅ Automated Verification | CHK-1 to CHK-7 validate comparator symmetry, quartile reconciliation, and exact normal-inverse probabilities |
-| ✅ Reproducible | Fixed random seeds (`20260410`) and deterministic YAML configurations |
+`scripts/01`-`03`, `04_dmsa_tea_lhs.py` and `05_generate_figures.py` belong to version 1 and to the optional re-extraction of source data. They need network access and are not required to reproduce the article.
 
 ---
 
-## ⚠️ Important Notes
+## Data Sources & Licensing
 
-### What This Is
-
-- ✅ A **parameterized numerical scenario experiment** coupling stochastic economics and geospatial portfolio governance
-- ✅ A **computational transparency exercise** establishing conditional comparative benchmarks for circular housing renewal
-- ✅ A **reproducible framework** demonstrating how spatial logistics and inflation exposure shift municipal grant feasibility
-
-### What This Is NOT
-
-- ❌ An ex-post econometric evaluation of completed construction contracts
-- ❌ A substitute for physical concrete core testing or certified secondary-material market transaction logs
-- ❌ An operational tool ready for blind deployment without local price, structural, and energy grid recalibration
-
-### Proper Use
-
-All inferences remain **strictly bounded to the calibrated simulation architecture**. Parameter variance rankings and tail-exceedance probabilities represent computational relationships within the specified baseline (Istanbul 2016–2025 macro regime), requiring localized empirical updates prior to field tendering.
+- **Code (`scripts/`):** Released under the [MIT License](LICENSE).
+- **Processed cohorts, results, and figures (`data/processed/`, `results/`, `figures/`):** Released under [CC BY 4.0](LICENSE-DATA.md).
+- **Third-party open datasets:** EUBUCCO v0.2 (`https://docs.eubucco.com/v0.2/`), RASMI v20230905 (`https://doi.org/10.5281/zenodo.10782341`), Eurostat (`env_wasgen`, `env_wastrt`, `sts_copi_q`), CBS StatLine (`82550NED`, `83704NED`, CBS 2025), INSEE/SDES (2024–2026), INE (2023, 2026), and Ministerio de Vivienda y Agenda Urbana (2025).
 
 ---
 
-## 📈 Expected Outputs
+## Citation
 
-| File | Description |
-|------|-------------|
-| `Table_4a_risk.csv` | Stochastic budget metrics |
-| `Table_4b_quartiles.csv` | Quartile-stratified exceedance rates |
-| `Table_5_deterministic_accounts.csv` | Baseline Tier I, II, and III cash flows |
-| `Table_6_carbon_ledger.csv` | Physical and monetized Boundary S carbon attribution |
-| `Table_7_portfolios.csv` | Feasibility thresholds and subset ranking variations |
-| `Table_S13_sobol.csv` | First- and total-order parameter sensitivity indices |
-| `Table_S17_geospatial.csv` | Empirical morphology (VoxCity) and network-adjusted grant caps (OSMnx) |
-| `appendix_controls_v2_log.txt` | Automated Pass/Fail verification log |
-| `Figure_*.png/.pdf` | Publication-ready, 300-dpi graphics |
+If you use this code or processed dataset, please cite `CITATION.cff` or:
 
----
+> Aghili, S., & Aygörmez, Y. (2026). *Preventing demolition waste vs. downcycling mineral flows: Demolition-calibrated stock projections and carbon circularity in European housing* (Version 2.2.4) [Software and data]. https://github.com/aghiliarash/european-residential-circularity
 
-## 🔬 Calibration Parameters
-
-| Parameter | Value | Notes |
-|-----------|-------|-------|
-| `N_DRAWS` | 40,000 | Baseline Monte Carlo sample size |
-| `SEED` | 20260410 | Ensures exact reproduction of all quartiles and standard errors |
-| Virgin Drift (μ_v) | 6.55%/yr | Calibrated to 2016–2025 TRY-real differential construction escalation |
-| Energy Drift (μ_e) | 3.50%/yr | Calibrated to 2016–2025 residential EPDK retail tariffs |
-| Grant CV | 3.0% | Lognormal uncertainty surrounding municipal tender execution |
-| Feasibility Target | 95.0% | Statutory reliability threshold for multi-site grant coverage |
-
----
-
-## 📚 Citation
-If you utilize this pipeline or framework, please cite the associated manuscript:
-
-```bibtex
-@article{aghili_2026,
-  author = {Aghili, Seyedarash and Aygörmez, Yurdakul},
-  title = {Circular Housing Renewal under Inflation: Cost Risk, Carbon Attribution, and Grant Portfolios},
-  year = {2026},
-  journal = { },
-  url = {https://github.com/aghiliarash/circular-housing-renewal-inflation}
-}
-```
-
----
-
-## 📜 License
-
-MIT License. free for academic and research use with attribution. See [LICENSE](LICENSE) for full text.
-
-
----
-
-## ✉️ Contact & Contributing
-
-Questions or feedback? Please open a GitHub issue.
-
-**Last Updated:** 2026  
-**Maintainer:** aghiliarash
-
+The earlier release, version 2.1.0, is archived at https://doi.org/10.5281/zenodo.25068298. Add the DOI of version 2.2.4 here once Zenodo has issued it.

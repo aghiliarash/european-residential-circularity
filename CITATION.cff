@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this software or dataset, please cite it as below."
+type: software
+title: "Preventing demolition waste vs. downcycling mineral flows: Demolition-calibrated stock projections and carbon circularity in European housing"
+version: 2.2.4
+date-released: 2026-12-27
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25068298
+    description: "Zenodo record of the earlier release, version 2.1.0"
+url: "https://github.com/aghiliarash/european-residential-circularity"
+repository-code: "https://github.com/aghiliarash/european-residential-circularity"
+license: MIT
+authors:
+  - family-names: Aghili
+    given-names: Seyedarash
+    email: seyedarash.aghili@std.yildiz.edu.tr
+    affiliation: "Department of Civil Engineering, Yıldız Technical University, Davutpaşa Campus, 34220 Istanbul, Türkiye"
+  - family-names: Aygörmez
+    given-names: Yurdakul
+    email: aygormez@yildiz.edu.tr
+    affiliation: "Department of Civil Engineering, Yıldız Technical University, Davutpaşa Campus, 34220 Istanbul, Türkiye"
+keywords:
+  - cleaner production
+  - waste prevention
+  - dynamic material stock modelling
+  - demolition rate calibration
+  - embodied carbon
+  - construction and demolition waste
+  - circular economy governance

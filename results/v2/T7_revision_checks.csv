@@ -1,0 +1,4 @@
+Country,Extended prior rate 2025 (%/yr),Extended prior BAU carbon (MtCO2e),Extended / calibrated carbon (x),"Conventional prior BAU carbon, v2 (MtCO2e)","Cementitious, concrete (%-pts of BAU)","Cementitious, brick (%-pts of BAU)",Brick share of cementitious potential (%),"B6 break-even (kgCO2e/m2/yr, dT=20)",P(S-B > S-A | k<3)
+ES,0.39 (0.30–0.53),187.9 (123.8–289.4),9.2,536.8 (339.3–860.4),4.4 (2.7–6.4),44.9 (24.2–69.2),91.0 (82.0–95.7),14.4 (9.8–21.1),0.9
+NL,0.54 (0.41–0.73),62.1 (40.8–94.6),3.8,173.4 (111.6–266.9),5.5 (3.1–8.3),64.1 (37.3–100.0),92.0 (83.5–96.7),14.3 (9.8–20.8),0.83
+FR,0.71 (0.54–0.97),345.4 (229.3–525.8),8.1,915.7 (611.6–1365.7),3.7 (2.1–5.5),40.5 (23.1–64.3),91.6 (82.8–96.5),14.5 (10.0–21.0),0.892

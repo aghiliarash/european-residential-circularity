@@ -1,0 +1,51 @@
+{
+  "title": "Preventing demolition waste vs. downcycling mineral flows: Demolition-calibrated stock projections and carbon circularity in European housing (Code, Processed Data, and Results)",
+  "upload_type": "software",
+  "version": "2.2.4",
+  "publication_date": "2026-12-27",
+  "description": "Reproducible Python 3.13 pipeline (seed 20261130), harmonised NUTS-2 residential building cohorts (39.94 million buildings across 48 mainland regions of Spain, the Netherlands, and France), ABC demolition-calibration targets and posterior samples, Monte Carlo outputs (10,000 Latin Hypercube draws), and publication figures supporting the Journal of Cleaner Production manuscript.",
+  "creators": [
+    {
+      "name": "Aghili, Seyedarash",
+      "affiliation": "Department of Civil Engineering, Yıldız Technical University, Davutpaşa Campus, 34220 Istanbul, Türkiye"
+    },
+    {
+      "name": "Aygörmez, Yurdakul",
+      "affiliation": "Department of Civil Engineering, Yıldız Technical University, Davutpaşa Campus, 34220 Istanbul, Türkiye"
+    }
+  ],
+  "keywords": [
+    "Cleaner production",
+    "Waste prevention",
+    "Dynamic material stock modelling",
+    "Demolition rate calibration",
+    "Embodied carbon",
+    "Construction and demolition waste",
+    "Circular economy governance"
+  ],
+  "access_right": "open",
+  "license": "MIT",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/aghiliarash/european-residential-circularity",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.5281/zenodo.10782341",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1038/s41597-023-02040-2",
+      "relation": "requires",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1038/s41597-024-03190-7",
+      "relation": "requires",
+      "scheme": "doi"
+    }
+  ],
+  "notes": "Corresponding author: Seyedarash Aghili (seyedarash.aghili@std.yildiz.edu.tr). Co-author: Yurdakul Aygörmez (aygormez@yildiz.edu.tr). Code: MIT. Processed data, results and figures: CC-BY-4.0. Raw inputs keep their original licences."
+}

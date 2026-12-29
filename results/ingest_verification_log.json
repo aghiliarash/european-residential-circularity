@@ -1,0 +1,176 @@
+{
+  "run_started_utc": "2026-11-29T19:37:43+00:00",
+  "environment": {
+    "python": "3.14.8",
+    "eurostat": "1.1.1",
+    "pandas": "3.1.1",
+    "requests": "2.34.2",
+    "pyarrow": "26.0.1"
+  },
+  "target_countries": [
+    "ES",
+    "NL",
+    "FR"
+  ],
+  "locked_selections": {
+    "cd_waste_code": "W121",
+    "sts_unit": "I21",
+    "sts_required_indicators": [
+      "PRC_PRR"
+    ]
+  },
+  "reachability_pings": {
+    "EUBUCCO_v0.2_Docs": {
+      "url": "https://docs.eubucco.com/v0.2/",
+      "method": "HEAD",
+      "http_status": 200,
+      "pass": true,
+      "checked_utc": "2026-11-29T19:37:44+00:00"
+    },
+    "JRC_DBSM_R2025_Catalogue": {
+      "url": "https://data.jrc.ec.europa.eu/dataset/a601a4a8-9289-4fc4-983a-25d54f957f3a",
+      "method": "GET (HEAD returned 405)",
+      "http_status": 200,
+      "pass": true,
+      "checked_utc": "2026-11-29T19:37:45+00:00"
+    }
+  },
+  "datasets": {
+    "rasmi": {
+      "dataset": "RASMI_v20230905-B",
+      "source_url": "https://zenodo.org/records/10782341/files/MI_ranges_20230905.xlsx?download=1",
+      "pass": true,
+      "retrieved_utc": "2026-11-29T19:37:46+00:00",
+      "expected_md5": "7545b40c91df28ba2f4125d2e44e2864",
+      "actual_md5": "7545b40c91df28ba2f4125d2e44e2864",
+      "md5_match": true,
+      "file_bytes": 198094,
+      "sheet_names": [
+        "concrete",
+        "brick",
+        "wood",
+        "steel",
+        "glass",
+        "plastics",
+        "aluminum",
+        "copper"
+      ]
+    },
+    "env_wasgen": {
+      "dataset": "Eurostat_env_wasgen",
+      "countries": [
+        "ES",
+        "NL",
+        "FR"
+      ],
+      "pass": true,
+      "retrieved_utc": "2026-11-29T19:37:52+00:00",
+      "raw_file": "data/raw/eurostat_env_wasgen_ES_NL_FR.parquet",
+      "raw_rows": 864,
+      "analysis_selection": {
+        "waste": "W121",
+        "nace_r2": "F"
+      },
+      "analysis_file": "data/raw/eurostat_env_wasgen_W121_ES_NL_FR.parquet",
+      "analysis_rows": 18,
+      "present_countries": [
+        "ES",
+        "FR",
+        "NL"
+      ],
+      "all_target_countries_present": true,
+      "latest_period_by_country": {
+        "ES": "2024",
+        "NL": "2024",
+        "FR": "2024"
+      },
+      "checks": {
+        "cd_waste_all_countries": true
+      }
+    },
+    "env_wastrt": {
+      "dataset": "Eurostat_env_wastrt",
+      "countries": [
+        "ES",
+        "NL",
+        "FR"
+      ],
+      "pass": true,
+      "retrieved_utc": "2026-11-29T19:37:55+00:00",
+      "raw_file": "data/raw/eurostat_env_wastrt_ES_NL_FR.parquet",
+      "raw_rows": 6414,
+      "analysis_selection": {
+        "waste": "W121"
+      },
+      "analysis_file": "data/raw/eurostat_env_wastrt_W121_ES_NL_FR.parquet",
+      "has_RCV_B_backfilling": true,
+      "has_HAZ_split": true,
+      "analysis_rows": 162,
+      "present_countries": [
+        "ES",
+        "FR",
+        "NL"
+      ],
+      "all_target_countries_present": true,
+      "latest_period_by_country": {
+        "ES": "2024",
+        "NL": "2024",
+        "FR": "2024"
+      },
+      "checks": {
+        "cd_waste_all_countries": true
+      }
+    },
+    "sts_copi_q": {
+      "dataset": "Eurostat_sts_copi_q",
+      "countries": [
+        "ES",
+        "NL",
+        "FR"
+      ],
+      "pass": true,
+      "retrieved_utc": "2026-11-29T19:37:56+00:00",
+      "raw_file": "data/raw/eurostat_sts_copi_q_ES_NL_FR.parquet",
+      "raw_rows": 20,
+      "analysis_selection": {
+        "unit": "I21"
+      },
+      "analysis_file": "data/raw/eurostat_sts_copi_q_I21_ES_NL_FR.parquet",
+      "indicator_coverage": {
+        "ES": [
+          "COST",
+          "PRC_PRR"
+        ],
+        "NL": [
+          "COST",
+          "PRC_PRR"
+        ],
+        "FR": [
+          "PRC_PRR"
+        ]
+      },
+      "required_indicators": [
+        "PRC_PRR"
+      ],
+      "missing_required_indicators": {},
+      "analysis_rows": 5,
+      "present_countries": [
+        "ES",
+        "FR",
+        "NL"
+      ],
+      "all_target_countries_present": true,
+      "latest_period_by_country": {
+        "ES": "2026-Q3",
+        "NL": "2026-Q3",
+        "FR": "2026-Q2"
+      },
+      "checks": {
+        "required_indicators_all_countries": true
+      }
+    }
+  },
+  "failed_components": [],
+  "overall_smoke_test_pass": true,
+  "run_finished_utc": "2026-11-29T19:37:56+00:00"
+}
