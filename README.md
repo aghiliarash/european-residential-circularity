@@ -2,7 +2,7 @@
 
 Reproducible data, model code, calibration targets, and figure-generation pipeline for:
 
-> **Preventing demolition waste vs. downcycling mineral flows: Demolition-calibrated stock projections and carbon circularity in European housing**  
+> **Demolition, Waste Recovery and Embodied Carbon in European Housing: Circular Economy Strategies**  
 > Seyedarash Aghili\*, Yurdakul Aygörmez  
 > Department of Civil Engineering, Yıldız Technical University, Davutpaşa Campus, 34220 Istanbul, Türkiye  
 > \*Corresponding author: `seyedarash.aghili@std.yildiz.edu.tr`
